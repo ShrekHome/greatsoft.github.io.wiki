@@ -39,4 +39,5 @@ Suppose you have VC++(such as 2010) and the latest CodeBlocks installed on your 
 5. Click **Settings**, select **Debugger**, then the **Debugger settings** dialog pop up, 
     * choose **GDB/CDB debugger - Default** from the left pane
     * set **Executable path:** to **C:\Program Files\Debugging Tools for Windows (x64)\cdb.exe**
-   If you don't have "Debugging Tools for Windows (x64)" installed, you need to install either 32 bit or 64 bit **Windows SDK for Windows 7 and .NET Framework 4** which can be downloaded from Microsoft developer's website.
+
+   If you don't have **Debugging Tools for Windows** installed, you need to install either 32 bit or 64 bit version of **Windows SDK for Windows 7 and .NET Framework 4** which can be downloaded from Microsoft developer's website.
