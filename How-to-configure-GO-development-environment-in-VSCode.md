@@ -1,0 +1,1 @@
+1. Download GOLang installer **go1.14.6.windows-amd64.msi** from [https://studygolang.com/dl](https://studygolang.com/dl), because the official golang.org is unreachable in China.
