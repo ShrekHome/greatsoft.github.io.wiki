@@ -86,6 +86,7 @@ and run it. After that, all plugins would be installed at %GOPATH%\bin.
 7. Editing user's settings.json, add the following lines:
 
 {
+
     "go.buildOnSave": "off",
 
     "go.useCodeSnippetsOnFunctionSuggestWithoutType": true,
